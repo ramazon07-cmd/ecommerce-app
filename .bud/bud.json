@@ -1,0 +1,6 @@
+{
+  "startupCommands": [
+    "cd /home/user/computer/ecommerce-app && python manage.py runserver 8000",
+    "cd /home/user/computer/ecommerce-app && npm install; npm run dev -- --port 5173"
+  ]
+}
